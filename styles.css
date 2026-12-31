@@ -694,6 +694,15 @@ button {
   background: var(--amber-soft);
 }
 
+.project-status.status-done {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.project-card--featured {
+  grid-column: 1 / -1;
+}
+
 .project-title {
   font-size: 1.2rem;
   font-weight: 650;

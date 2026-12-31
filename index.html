@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Haomak1r — Full Stack Developer &amp; Security Enthusiast</title>
-  <meta name="description" content="Haomak1r 的个人作品集 — 专注于 Java 开发、网络编程与创新技术实践，展示 JavaExam、TranslateDemo、UDPChat 与 FireRoom 等开源项目。">
+  <meta name="description" content="Haomak1r 的个人作品集 — 专注于 Java 与 Android 开发、网络编程与创新技术实践，展示 FireRoom、清屏 (SplashSkipper)、JavaExam、TranslateDemo 与 UDPChat 等开源项目。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -114,10 +114,10 @@
                 <span>cat stack.json</span>
               </div>
               <div class="cmd-output">
-                <p><span class="cmd-key">languages:</span> Java, SQL, HTML/CSS/JS</p>
-                <p><span class="cmd-key">core:</span> MultiThread, UDP, Swing</p>
-                <p><span class="cmd-key">tools:</span> Maven, Git, REST APIs</p>
-                <p><span class="cmd-key">projects:</span> 4 open repositories</p>
+                <p><span class="cmd-key">languages:</span> Java, Kotlin, SQL, JS</p>
+                <p><span class="cmd-key">platform:</span> Android, Desktop, Network</p>
+                <p><span class="cmd-key">ui/data:</span> Compose, M3, Firebase</p>
+                <p><span class="cmd-key">projects:</span> 5 open repositories</p>
               </div>
             </div>
 
@@ -128,7 +128,7 @@
               </div>
               <div class="cmd-output">
                 <p><span class="cmd-key">state:</span> <span class="cmd-value-ok">ONLINE</span></p>
-                <p><span class="cmd-key">active:</span> Building FireRoom</p>
+                <p><span class="cmd-key">latest:</span> FireRoom &amp; 清屏 v0.4.2</p>
                 <p><span class="cmd-key">connection:</span> SECURE (TLS)</p>
                 <p><span class="cmd-key">updated:</span> 2026-12</p>
               </div>
@@ -156,10 +156,10 @@
         <div class="about-grid reveal">
           <div class="about-copy">
             <p>
-              你好，欢迎访问我的个人空间。我是一名热爱技术的开发者与网络安全爱好者，目前主要围绕 Java 工程开发、网络通信编程以及实用型应用构建展开实践。
+              你好，欢迎访问我的个人空间。我是一名热爱技术的开发者与网络安全爱好者，目前主要围绕 Java / Kotlin 工程开发、Android 应用构建与网络通信编程展开实践。
             </p>
             <p>
-              下方收录了我近期在 GitHub 上维护和开发的代表性项目，涵盖多线程桌面考试系统、双引擎翻译工具、UDP 即时聊天室，以及仍在持续迭代的新项目。
+              下方收录了我在 GitHub 上维护的 5 个开源项目，涵盖实时多聊天室应用、本地离线开屏跳过工具、多线程桌面考试系统、双引擎翻译工具与 UDP 即时聊天室。
             </p>
           </div>
 
@@ -173,7 +173,7 @@
             </div>
             <div class="highlight-row">
               <span class="highlight-label">核心方向</span>
-              <span class="highlight-value">Java 开发 / 网络编程</span>
+              <span class="highlight-value">Java / Android / 网络编程</span>
             </div>
             <div class="highlight-row">
               <span class="highlight-label">技术兴趣</span>
@@ -181,7 +181,7 @@
             </div>
             <div class="highlight-row">
               <span class="highlight-label">开源项目</span>
-              <span class="highlight-value">4 个仓库持续更新</span>
+              <span class="highlight-value">5 个公开仓库</span>
             </div>
           </div>
         </div>
@@ -200,7 +200,78 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: JavaExam -->
+          <!-- Project 1: FireRoom (Featured) -->
+          <a href="https://github.com/Haomak1r/FireRoom" target="_blank" rel="noopener noreferrer" class="project-card project-card--featured reveal" id="project-fireroom">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+                </svg>
+              </span>
+              <div class="project-meta">
+                <span class="project-status status-done">已完成</span>
+                <span class="project-index">01</span>
+              </div>
+            </div>
+            <h3 class="project-title">FireRoom</h3>
+            <p class="project-description">
+              基于 Java、Material Design 3 与 Firebase Realtime Database 的轻量级 Android 多聊天室应用。支持昵称注册、多房间大厅与创建、实时消息收发及离线缓存（Android 7.0–15），已配备单元测试与 CI。
+            </p>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">Android</span>
+                <span class="tag">Material 3</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <span class="project-arrow">
+                查看
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/>
+                  <path d="M7 7h10v10"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Project 2: SplashSkipper (清屏) -->
+          <a href="https://github.com/Haomak1r/SplashSkipper" target="_blank" rel="noopener noreferrer" class="project-card reveal" id="project-splashskipper">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
+                  <path d="M12 18h.01"/>
+                  <path d="m9 9 6 0"/>
+                  <path d="m12 6 3 3-3 3"/>
+                </svg>
+              </span>
+              <div class="project-meta">
+                <span class="project-status status-done">v0.4.2</span>
+                <span class="project-index">02</span>
+              </div>
+            </div>
+            <h3 class="project-title">清屏（SplashSkipper）</h3>
+            <p class="project-description">
+              本地离线、无联网权限的 Android 开屏广告跳过助手。基于 AccessibilityService 与 Jetpack Compose 构建，提供 6 步设置向导、按应用统计与安全识别点击机制。
+            </p>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Kotlin</span>
+                <span class="tag">Android</span>
+                <span class="tag">Compose</span>
+                <span class="tag">Material 3</span>
+              </div>
+              <span class="project-arrow">
+                查看
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/>
+                  <path d="M7 7h10v10"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Project 3: JavaExam -->
           <a href="https://github.com/Haomak1r/JavaExam" target="_blank" rel="noopener noreferrer" class="project-card reveal" id="project-javaexam">
             <div class="project-top">
               <span class="project-icon" aria-hidden="true">
@@ -210,7 +281,7 @@
                 </svg>
               </span>
               <div class="project-meta">
-                <span class="project-index">01</span>
+                <span class="project-index">03</span>
               </div>
             </div>
             <h3 class="project-title">JavaExam</h3>
@@ -234,7 +305,7 @@
             </div>
           </a>
 
-          <!-- Project 2: TranslateDemo -->
+          <!-- Project 4: TranslateDemo -->
           <a href="https://github.com/Haomak1r/TranslateDemo" target="_blank" rel="noopener noreferrer" class="project-card reveal" id="project-translatedemo">
             <div class="project-top">
               <span class="project-icon" aria-hidden="true">
@@ -245,7 +316,7 @@
                 </svg>
               </span>
               <div class="project-meta">
-                <span class="project-index">02</span>
+                <span class="project-index">04</span>
               </div>
             </div>
             <h3 class="project-title">TranslateDemo</h3>
@@ -269,7 +340,7 @@
             </div>
           </a>
 
-          <!-- Project 3: UDPChat -->
+          <!-- Project 5: UDPChat -->
           <a href="https://github.com/Haomak1r/UDPChat" target="_blank" rel="noopener noreferrer" class="project-card reveal" id="project-udpchat">
             <div class="project-top">
               <span class="project-icon" aria-hidden="true">
@@ -278,7 +349,7 @@
                 </svg>
               </span>
               <div class="project-meta">
-                <span class="project-index">03</span>
+                <span class="project-index">05</span>
               </div>
             </div>
             <h3 class="project-title">UDPChat</h3>
@@ -291,39 +362,6 @@
                 <span class="tag">UDP</span>
                 <span class="tag">Network</span>
                 <span class="tag">Socket</span>
-              </div>
-              <span class="project-arrow">
-                查看
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7"/>
-                  <path d="M7 7h10v10"/>
-                </svg>
-              </span>
-            </div>
-          </a>
-
-          <!-- Project 4: FireRoom -->
-          <a href="https://github.com/Haomak1r/FireRoom" target="_blank" rel="noopener noreferrer" class="project-card reveal" id="project-fireroom">
-            <div class="project-top">
-              <span class="project-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
-                </svg>
-              </span>
-              <div class="project-meta">
-                <span class="project-status">开发中</span>
-                <span class="project-index">04</span>
-              </div>
-            </div>
-            <h3 class="project-title">FireRoom</h3>
-            <p class="project-description">
-              高级项目系统（正在开发中）。持续探索更多创新功能与现代化技术架构的实现。
-            </p>
-            <div class="project-footer">
-              <div class="project-tags">
-                <span class="tag">Java</span>
-                <span class="tag">Development</span>
-                <span class="tag">Innovation</span>
               </div>
               <span class="project-arrow">
                 查看
